@@ -1,1 +1,5 @@
-{"version":"0.45.8","downloadUrl":"https://raw.githubusercontent.com/dq-xq/dq-multiplayer/main/DQ-Multiplayer-v0.45.8-server-fix.zip","sha256":"132ADF1792B20ED11A8A363D7F466C57702A63C9F05F4428DF97A010032A22B5"}
+{
+  "downloadUrl": "https://raw.githubusercontent.com/dq-xq/dq-multiplayer/main/DQ-Multiplayer-v0.45.103-stability.zip",
+  "version": "0.45.103",
+  "sha256": "D82F035B79E52BA48FBDE2C58065193BF982D1A58EFE0CBE291DB47B1EF7E1EE"
+}
